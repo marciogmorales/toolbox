@@ -25,15 +25,15 @@ AMD@DXFEED,398.59,Prev Day Low 398.59,#ffffff,#008800,left,3,TRUE
 AMD@DXFEED,400.00,Put Wall/Key Gamma Strike/Key Delta Strike 400.00,#ffffff,#00AA00,left,3,TRUE
 AMD@DXFEED,500.00,Call Wall 500.00,#ffffff,#FF0000,left,3,TRUE
 AMD@DXFEED,415.00,0DTE Put Wall 415.00,#ffffff,#00AA00,left,3,TRUE
-AMD@DXFEED,430.00,0DTE Call Wall/0DTE Most Positive Net Gamma 430.00,#ffffff,#FF0000,left,3,TRUE
-AMD@DXFEED,425.00,0DTE Most Negative Net Gamma 425.00,#ffffff,#FF8C00,left,3,TRUE
+AMD@DXFEED,435.00,0DTE Call Wall 435.00,#ffffff,#FF0000,left,3,TRUE
+AMD@DXFEED,430.00,0DTE Most Negative Net Gamma 430.00,#ffffff,#FF8C00,left,3,TRUE
+AMD@DXFEED,432.50,0DTE Most Positive Net Gamma 432.50,#ffffff,#0000FF,left,3,TRUE
 AMZN@DXFEED,261.19,Day High 261.19,#ffffff,#FF0000,left,3,TRUE
 AMZN@DXFEED,255.63,Day Low 255.63,#ffffff,#00AA00,left,3,TRUE
 AMZN@DXFEED,255.28,Prev Day High 255.28,#ffffff,#CC0000,left,3,TRUE
 AMZN@DXFEED,248.45,Prev Day Low 248.45,#ffffff,#008800,left,3,TRUE
-AMZN@DXFEED,250.00,Put Wall/Key Delta Strike/0DTE Put Wall 250.00,#ffffff,#00AA00,left,3,TRUE
+AMZN@DXFEED,250.00,Put Wall/Key Delta Strike/0DTE Put Wall/0DTE Most Negative Net Gamma 250.00,#ffffff,#00AA00,left,3,TRUE
 AMZN@DXFEED,260.00,Call Wall/Key Gamma Strike/0DTE Call Wall/0DTE Most Positive Net Gamma 260.00,#ffffff,#FF0000,left,3,TRUE
-AMZN@DXFEED,257.50,0DTE Most Negative Net Gamma 257.50,#ffffff,#FF8C00,left,3,TRUE
 ANT@DXFEED,109.00,Day High 109.00,#ffffff,#FF0000,left,3,TRUE
 ANT@DXFEED,95.66,Day Low 95.66,#ffffff,#00AA00,left,3,TRUE
 ANT@DXFEED,93.39,Prev Day High 93.39,#ffffff,#CC0000,left,3,TRUE
@@ -49,11 +49,9 @@ AVGO@DXFEED,318.80,Day Low 318.80,#ffffff,#00AA00,left,3,TRUE
 AVGO@DXFEED,313.13,Prev Day High 313.13,#ffffff,#CC0000,left,3,TRUE
 AVGO@DXFEED,304.75,Prev Day Low 304.75,#ffffff,#008800,left,3,TRUE
 AVGO@DXFEED,300.00,Put Wall/Key Delta Strike 300.00,#ffffff,#00AA00,left,3,TRUE
-AVGO@DXFEED,350.00,Call Wall/Key Gamma Strike 350.00,#ffffff,#FF0000,left,3,TRUE
-AVGO@DXFEED,255.00,0DTE Put Wall 255.00,#ffffff,#00AA00,left,3,TRUE
-AVGO@DXFEED,330.00,0DTE Call Wall 330.00,#ffffff,#FF0000,left,3,TRUE
-AVGO@DXFEED,325.00,0DTE Most Negative Net Gamma 325.00,#ffffff,#FF8C00,left,3,TRUE
-AVGO@DXFEED,327.50,0DTE Most Positive Net Gamma 327.50,#ffffff,#0000FF,left,3,TRUE
+AVGO@DXFEED,350.00,Call Wall 350.00,#ffffff,#FF0000,left,3,TRUE
+AVGO@DXFEED,330.00,Key Gamma Strike/0DTE Call Wall/0DTE Most Positive Net Gamma 330.00,#ffffff,#FF8C00,left,3,TRUE
+AVGO@DXFEED,325.00,0DTE Put Wall/0DTE Most Negative Net Gamma 325.00,#ffffff,#00AA00,left,3,TRUE
 BABA@DXFEED,100.00,Put Wall/Key Delta Strike 100.00,#ffffff,#00AA00,left,3,TRUE
 BABA@DXFEED,120.00,Call Wall 120.00,#ffffff,#FF0000,left,3,TRUE
 BABA@DXFEED,113.00,Key Gamma Strike/0DTE Put Wall/0DTE Most Negative Net Gamma 113.00,#ffffff,#FF8C00,left,3,TRUE
@@ -169,9 +167,8 @@ MU@DXFEED,669.84,Day Low 669.84,#ffffff,#00AA00,left,3,TRUE
 MU@DXFEED,654.44,Prev Day High 654.44,#ffffff,#CC0000,left,3,TRUE
 MU@DXFEED,607.27,Prev Day Low 607.27,#ffffff,#008800,left,3,TRUE
 MU@DXFEED,600.00,Put Wall 600.00,#ffffff,#00AA00,left,3,TRUE
-MU@DXFEED,700.00,Call Wall/Key Gamma Strike/Key Delta Strike/0DTE Call Wall 700.00,#ffffff,#FF0000,left,3,TRUE
-MU@DXFEED,690.00,0DTE Put Wall/0DTE Most Positive Net Gamma 690.00,#ffffff,#00AA00,left,3,TRUE
-MU@DXFEED,685.00,0DTE Most Negative Net Gamma 685.00,#ffffff,#FF8C00,left,3,TRUE
+MU@DXFEED,700.00,Call Wall/Key Gamma Strike/Key Delta Strike/0DTE Call Wall/0DTE Most Positive Net Gamma 700.00,#ffffff,#FF0000,left,3,TRUE
+MU@DXFEED,690.00,0DTE Put Wall/0DTE Most Negative Net Gamma 690.00,#ffffff,#00AA00,left,3,TRUE
 NBIS@DXFEED,99.34,Day High 99.34,#ffffff,#FF0000,left,3,TRUE
 NBIS@DXFEED,89.08,Day Low 89.08,#ffffff,#00AA00,left,3,TRUE
 NBIS@DXFEED,90.01,Prev Day High 90.01,#ffffff,#CC0000,left,3,TRUE
@@ -187,7 +184,7 @@ NVDA@DXFEED,145.39,Prev Day Low 145.39,#ffffff,#008800,left,3,TRUE
 NVDA@DXFEED,150.00,Put Wall/Key Gamma Strike/Key Delta Strike/0DTE Put Wall 150.00,#ffffff,#00AA00,left,3,TRUE
 NVDA@DXFEED,170.00,Call Wall 170.00,#ffffff,#FF0000,left,3,TRUE
 NVDA@DXFEED,152.50,0DTE Call Wall/0DTE Most Positive Net Gamma 152.50,#ffffff,#FF0000,left,3,TRUE
-NVDA@DXFEED,140.00,0DTE Most Negative Net Gamma 140.00,#ffffff,#FF8C00,left,3,TRUE
+NVDA@DXFEED,148.00,0DTE Most Negative Net Gamma 148.00,#ffffff,#FF8C00,left,3,TRUE
 ORCL@DXFEED,120.00,Put Wall 120.00,#ffffff,#00AA00,left,3,TRUE
 ORCL@DXFEED,135.00,Call Wall 135.00,#ffffff,#FF0000,left,3,TRUE
 ORCL@DXFEED,130.00,Key Gamma Strike 130.00,#ffffff,#FF8C00,left,3,TRUE
