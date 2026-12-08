@@ -1,14 +1,13 @@
 Symbol,Price Level,Note,Foreground Color,Background Color,Text Alignment,DIAMETER, DRAW_NOTE_PRICE_HORIZONTAL_LINE
 AAL@DXFEED,12.00,Put Wall 12.00,#ffffff,#00AA00,left,3,TRUE
 AAL@DXFEED,15.00,Call Wall/Key Gamma Strike/Key Delta Strike 15.00,#ffffff,#FF0000,left,3,TRUE
-AAPL@DXFEED,351.87,Day High 351.87,#ffffff,#FF0000,left,3,TRUE
+AAPL@DXFEED,352.70,Day High 352.70,#ffffff,#FF0000,left,3,TRUE
 AAPL@DXFEED,348.16,Day Low 348.16,#ffffff,#00AA00,left,3,TRUE
 AAPL@DXFEED,352.16,Prev Day High 352.16,#ffffff,#CC0000,left,3,TRUE
 AAPL@DXFEED,345.33,Prev Day Low 345.33,#ffffff,#008800,left,3,TRUE
 AAPL@DXFEED,340.00,Put Wall 340.00,#ffffff,#00AA00,left,3,TRUE
 AAPL@DXFEED,360.00,Call Wall 360.00,#ffffff,#FF0000,left,3,TRUE
-AAPL@DXFEED,350.00,Key Gamma Strike 350.00,#ffffff,#FF8C00,left,3,TRUE
-AAPL@DXFEED,300.00,Key Delta Strike 300.00,#ffffff,#0000FF,left,3,TRUE
+AAPL@DXFEED,350.00,Key Gamma Strike/Key Delta Strike 350.00,#ffffff,#FF8C00,left,3,TRUE
 ADBE@DXFEED,220.00,Put Wall/Key Gamma Strike 220.00,#ffffff,#00AA00,left,3,TRUE
 ADBE@DXFEED,240.00,Call Wall 240.00,#ffffff,#FF0000,left,3,TRUE
 ADBE@DXFEED,200.00,Key Delta Strike 200.00,#ffffff,#0000FF,left,3,TRUE
@@ -18,18 +17,18 @@ AMAT@DXFEED,400.00,Put Wall/Key Gamma Strike 400.00,#ffffff,#00AA00,left,3,TRUE
 AMAT@DXFEED,600.00,Call Wall 600.00,#ffffff,#FF0000,left,3,TRUE
 AMAT@DXFEED,500.00,Key Delta Strike 500.00,#ffffff,#0000FF,left,3,TRUE
 AMD@DXFEED,433.59,Day High 433.59,#ffffff,#FF0000,left,3,TRUE
-AMD@DXFEED,427.40,Day Low 427.40,#ffffff,#00AA00,left,3,TRUE
+AMD@DXFEED,421.50,Day Low 421.50,#ffffff,#00AA00,left,3,TRUE
 AMD@DXFEED,431.97,Prev Day High 431.97,#ffffff,#CC0000,left,3,TRUE
 AMD@DXFEED,417.72,Prev Day Low 417.72,#ffffff,#008800,left,3,TRUE
 AMD@DXFEED,400.00,Put Wall/Key Gamma Strike 400.00,#ffffff,#00AA00,left,3,TRUE
 AMD@DXFEED,500.00,Call Wall/Key Delta Strike 500.00,#ffffff,#FF0000,left,3,TRUE
-AMZN@DXFEED,257.99,Day High 257.99,#ffffff,#FF0000,left,3,TRUE
+AMZN@DXFEED,259.72,Day High 259.72,#ffffff,#FF0000,left,3,TRUE
 AMZN@DXFEED,255.66,Day Low 255.66,#ffffff,#00AA00,left,3,TRUE
 AMZN@DXFEED,257.85,Prev Day High 257.85,#ffffff,#CC0000,left,3,TRUE
 AMZN@DXFEED,254.15,Prev Day Low 254.15,#ffffff,#008800,left,3,TRUE
 AMZN@DXFEED,250.00,Put Wall/Key Delta Strike 250.00,#ffffff,#00AA00,left,3,TRUE
 AMZN@DXFEED,260.00,Call Wall/Key Gamma Strike 260.00,#ffffff,#FF0000,left,3,TRUE
-ANT@DXFEED,114.67,Day High 114.67,#ffffff,#FF0000,left,3,TRUE
+ANT@DXFEED,115.23,Day High 115.23,#ffffff,#FF0000,left,3,TRUE
 ANT@DXFEED,112.76,Day Low 112.76,#ffffff,#00AA00,left,3,TRUE
 ANT@DXFEED,120.15,Prev Day High 120.15,#ffffff,#CC0000,left,3,TRUE
 ANT@DXFEED,113.73,Prev Day Low 113.73,#ffffff,#008800,left,3,TRUE
@@ -38,7 +37,7 @@ ANT@DXFEED,125.00,Call Wall 125.00,#ffffff,#FF0000,left,3,TRUE
 ARM@DXFEED,300.00,Put Wall 300.00,#ffffff,#00AA00,left,3,TRUE
 ARM@DXFEED,350.00,Call Wall 350.00,#ffffff,#FF0000,left,3,TRUE
 ARM@DXFEED,320.00,Key Gamma Strike/Key Delta Strike 320.00,#ffffff,#FF8C00,left,3,TRUE
-AVGO@DXFEED,315.01,Day High 315.01,#ffffff,#FF0000,left,3,TRUE
+AVGO@DXFEED,315.10,Day High 315.10,#ffffff,#FF0000,left,3,TRUE
 AVGO@DXFEED,310.50,Day Low 310.50,#ffffff,#00AA00,left,3,TRUE
 AVGO@DXFEED,311.50,Prev Day High 311.50,#ffffff,#CC0000,left,3,TRUE
 AVGO@DXFEED,300.75,Prev Day Low 300.75,#ffffff,#008800,left,3,TRUE
@@ -49,10 +48,9 @@ BABA@DXFEED,120.00,Call Wall 120.00,#ffffff,#FF0000,left,3,TRUE
 BABA@DXFEED,113.00,Key Gamma Strike/0DTE Put Wall/0DTE Most Negative Net Gamma 113.00,#ffffff,#FF8C00,left,3,TRUE
 BABA@DXFEED,114.00,0DTE Call Wall/0DTE Most Positive Net Gamma 114.00,#ffffff,#FF0000,left,3,TRUE
 BE@DXFEED,197.50,Day High 197.50,#ffffff,#FF0000,left,3,TRUE
-BE@DXFEED,193.23,Day Low 193.23,#ffffff,#00AA00,left,3,TRUE
+BE@DXFEED,190.00,Day Low/Put Wall 190.00,#ffffff,#00AA00,left,3,TRUE
 BE@DXFEED,202.00,Prev Day High 202.00,#ffffff,#CC0000,left,3,TRUE
 BE@DXFEED,189.64,Prev Day Low 189.64,#ffffff,#008800,left,3,TRUE
-BE@DXFEED,190.00,Put Wall 190.00,#ffffff,#00AA00,left,3,TRUE
 BE@DXFEED,200.00,Call Wall/Key Gamma Strike/Key Delta Strike 200.00,#ffffff,#FF0000,left,3,TRUE
 BIRD@DXFEED,1.09,Day High 1.09,#ffffff,#FF0000,left,3,TRUE
 BIRD@DXFEED,1.05,Day Low/Prev Day Low 1.05,#ffffff,#00AA00,left,3,TRUE
@@ -69,8 +67,8 @@ CRWD@DXFEED,200.00,Key Delta Strike 200.00,#ffffff,#0000FF,left,3,TRUE
 CRWD@DXFEED,212.50,0DTE Put Wall/0DTE Most Negative Net Gamma 212.50,#ffffff,#00AA00,left,3,TRUE
 CRWV@DXFEED,55.00,Put Wall 55.00,#ffffff,#00AA00,left,3,TRUE
 CRWV@DXFEED,60.00,Call Wall/Key Gamma Strike/Key Delta Strike 60.00,#ffffff,#FF0000,left,3,TRUE
-DELL@DXFEED,340.86,Day High 340.86,#ffffff,#FF0000,left,3,TRUE
-DELL@DXFEED,335.99,Day Low 335.99,#ffffff,#00AA00,left,3,TRUE
+DELL@DXFEED,341.42,Day High 341.42,#ffffff,#FF0000,left,3,TRUE
+DELL@DXFEED,334.14,Day Low 334.14,#ffffff,#00AA00,left,3,TRUE
 DELL@DXFEED,336.52,Prev Day High 336.52,#ffffff,#CC0000,left,3,TRUE
 DELL@DXFEED,318.88,Prev Day Low 318.88,#ffffff,#008800,left,3,TRUE
 DELL@DXFEED,300.00,Put Wall 300.00,#ffffff,#00AA00,left,3,TRUE
@@ -84,7 +82,7 @@ ELF@DXFEED,115.00,Call Wall 115.00,#ffffff,#FF0000,left,3,TRUE
 ELF@DXFEED,105.00,Key Gamma Strike 105.00,#ffffff,#FF8C00,left,3,TRUE
 ELF@DXFEED,94.00,0DTE Put Wall/0DTE Most Negative Net Gamma 94.00,#ffffff,#00AA00,left,3,TRUE
 ELF@DXFEED,112.00,0DTE Call Wall/0DTE Most Positive Net Gamma 112.00,#ffffff,#FF0000,left,3,TRUE
-FISV@DXFEED,54.82,Day High 54.82,#ffffff,#FF0000,left,3,TRUE
+FISV@DXFEED,54.94,Day High 54.94,#ffffff,#FF0000,left,3,TRUE
 FISV@DXFEED,54.47,Day Low 54.47,#ffffff,#00AA00,left,3,TRUE
 FISV@DXFEED,55.33,Prev Day High 55.33,#ffffff,#CC0000,left,3,TRUE
 FISV@DXFEED,53.60,Prev Day Low 53.60,#ffffff,#008800,left,3,TRUE
@@ -105,24 +103,22 @@ HIMS@DXFEED,30.00,Call Wall/Key Gamma Strike/Key Delta Strike 30.00,#ffffff,#FF0
 HOOD@DXFEED,90.00,Put Wall 90.00,#ffffff,#00AA00,left,3,TRUE
 HOOD@DXFEED,100.00,Call Wall/Key Gamma Strike/Key Delta Strike 100.00,#ffffff,#FF0000,left,3,TRUE
 INTC@DXFEED,56.38,Day High 56.38,#ffffff,#FF0000,left,3,TRUE
-INTC@DXFEED,55.64,Day Low 55.64,#ffffff,#00AA00,left,3,TRUE
+INTC@DXFEED,55.20,Day Low 55.20,#ffffff,#00AA00,left,3,TRUE
 INTC@DXFEED,56.20,Prev Day High 56.20,#ffffff,#CC0000,left,3,TRUE
 INTC@DXFEED,54.36,Prev Day Low 54.36,#ffffff,#008800,left,3,TRUE
 INTC@DXFEED,55.00,Put Wall 55.00,#ffffff,#00AA00,left,3,TRUE
-INTC@DXFEED,60.00,Call Wall/Key Gamma Strike 60.00,#ffffff,#FF0000,left,3,TRUE
-INTC@DXFEED,80.00,Key Delta Strike 80.00,#ffffff,#0000FF,left,3,TRUE
+INTC@DXFEED,60.00,Call Wall/Key Gamma Strike/Key Delta Strike 60.00,#ffffff,#FF0000,left,3,TRUE
 INTU@DXFEED,340.00,Put Wall/Key Gamma Strike 340.00,#ffffff,#00AA00,left,3,TRUE
 INTU@DXFEED,390.00,Call Wall 390.00,#ffffff,#FF0000,left,3,TRUE
 INTU@DXFEED,300.00,Key Delta Strike 300.00,#ffffff,#0000FF,left,3,TRUE
 IONQ@DXFEED,40.00,Put Wall/Key Gamma Strike/Key Delta Strike 40.00,#ffffff,#00AA00,left,3,TRUE
 IONQ@DXFEED,45.00,Call Wall 45.00,#ffffff,#FF0000,left,3,TRUE
 IREN@DXFEED,13.37,Day High 13.37,#ffffff,#FF0000,left,3,TRUE
-IREN@DXFEED,12.97,Day Low 12.97,#ffffff,#00AA00,left,3,TRUE
+IREN@DXFEED,12.96,Day Low/Prev Day Low 12.96,#ffffff,#00AA00,left,3,TRUE
 IREN@DXFEED,14.00,Prev Day High 14.00,#ffffff,#CC0000,left,3,TRUE
-IREN@DXFEED,12.96,Prev Day Low 12.96,#ffffff,#008800,left,3,TRUE
 IREN@DXFEED,10.00,Put Wall 10.00,#ffffff,#00AA00,left,3,TRUE
 IREN@DXFEED,20.00,Call Wall/Key Gamma Strike/Key Delta Strike 20.00,#ffffff,#FF0000,left,3,TRUE
-JNJ@DXFEED,269.31,Day High 269.31,#ffffff,#FF0000,left,3,TRUE
+JNJ@DXFEED,270.32,Day High 270.32,#ffffff,#FF0000,left,3,TRUE
 JNJ@DXFEED,265.01,Day Low 265.01,#ffffff,#00AA00,left,3,TRUE
 JNJ@DXFEED,270.93,Prev Day High 270.93,#ffffff,#CC0000,left,3,TRUE
 JNJ@DXFEED,266.86,Prev Day Low 266.86,#ffffff,#008800,left,3,TRUE
@@ -131,7 +127,7 @@ JNJ@DXFEED,280.00,Call Wall 280.00,#ffffff,#FF0000,left,3,TRUE
 JNJ@DXFEED,270.00,Key Gamma Strike/Key Delta Strike 270.00,#ffffff,#FF8C00,left,3,TRUE
 JPM@DXFEED,330.00,Put Wall/Key Gamma Strike/Key Delta Strike 330.00,#ffffff,#00AA00,left,3,TRUE
 JPM@DXFEED,350.00,Call Wall 350.00,#ffffff,#FF0000,left,3,TRUE
-LLY@DXFEED,1446.76,Day High 1446.76,#ffffff,#FF0000,left,3,TRUE
+LLY@DXFEED,1451.26,Day High 1451.26,#ffffff,#FF0000,left,3,TRUE
 LLY@DXFEED,1427.20,Day Low 1427.20,#ffffff,#00AA00,left,3,TRUE
 LLY@DXFEED,1438.34,Prev Day High 1438.34,#ffffff,#CC0000,left,3,TRUE
 LLY@DXFEED,1408.27,Prev Day Low 1408.27,#ffffff,#008800,left,3,TRUE
@@ -141,7 +137,7 @@ LLY@DXFEED,1400.00,Key Gamma Strike/Key Delta Strike 1400.00,#ffffff,#FF8C00,lef
 LULU@DXFEED,110.00,Put Wall 110.00,#ffffff,#00AA00,left,3,TRUE
 LULU@DXFEED,130.00,Call Wall 130.00,#ffffff,#FF0000,left,3,TRUE
 LULU@DXFEED,120.00,Key Gamma Strike/Key Delta Strike 120.00,#ffffff,#FF8C00,left,3,TRUE
-META@DXFEED,664.38,Day High 664.38,#ffffff,#FF0000,left,3,TRUE
+META@DXFEED,666.85,Day High 666.85,#ffffff,#FF0000,left,3,TRUE
 META@DXFEED,655.20,Day Low 655.20,#ffffff,#00AA00,left,3,TRUE
 META@DXFEED,659.18,Prev Day High 659.18,#ffffff,#CC0000,left,3,TRUE
 META@DXFEED,637.32,Prev Day Low 637.32,#ffffff,#008800,left,3,TRUE
@@ -151,40 +147,40 @@ MRNA@DXFEED,120.00,Put Wall/Key Gamma Strike 120.00,#ffffff,#00AA00,left,3,TRUE
 MRNA@DXFEED,155.00,Call Wall 155.00,#ffffff,#FF0000,left,3,TRUE
 MRNA@DXFEED,100.00,Key Delta Strike 100.00,#ffffff,#0000FF,left,3,TRUE
 MRVL@DXFEED,149.03,Day High 149.03,#ffffff,#FF0000,left,3,TRUE
-MRVL@DXFEED,146.83,Day Low 146.83,#ffffff,#00AA00,left,3,TRUE
+MRVL@DXFEED,146.10,Day Low 146.10,#ffffff,#00AA00,left,3,TRUE
 MRVL@DXFEED,149.00,Prev Day High 149.00,#ffffff,#CC0000,left,3,TRUE
 MRVL@DXFEED,138.97,Prev Day Low 138.97,#ffffff,#008800,left,3,TRUE
-MRVL@DXFEED,140.00,Put Wall 140.00,#ffffff,#00AA00,left,3,TRUE
+MRVL@DXFEED,145.00,Put Wall 145.00,#ffffff,#00AA00,left,3,TRUE
 MRVL@DXFEED,150.00,Call Wall/Key Gamma Strike/Key Delta Strike 150.00,#ffffff,#FF0000,left,3,TRUE
-MSFT@DXFEED,469.40,Day High 469.40,#ffffff,#FF0000,left,3,TRUE
+MSFT@DXFEED,471.67,Day High 471.67,#ffffff,#FF0000,left,3,TRUE
 MSFT@DXFEED,460.69,Day Low 460.69,#ffffff,#00AA00,left,3,TRUE
 MSFT@DXFEED,460.17,Prev Day High 460.17,#ffffff,#CC0000,left,3,TRUE
 MSFT@DXFEED,450.52,Prev Day Low 450.52,#ffffff,#008800,left,3,TRUE
 MSFT@DXFEED,450.00,Put Wall/Key Gamma Strike 450.00,#ffffff,#00AA00,left,3,TRUE
 MSFT@DXFEED,500.00,Call Wall/Key Delta Strike 500.00,#ffffff,#FF0000,left,3,TRUE
-MSTR@DXFEED,65.81,Day High 65.81,#ffffff,#FF0000,left,3,TRUE
-MSTR@DXFEED,64.75,Day Low 64.75,#ffffff,#00AA00,left,3,TRUE
+MSTR@DXFEED,66.06,Day High 66.06,#ffffff,#FF0000,left,3,TRUE
+MSTR@DXFEED,64.72,Day Low 64.72,#ffffff,#00AA00,left,3,TRUE
 MSTR@DXFEED,66.09,Prev Day High 66.09,#ffffff,#CC0000,left,3,TRUE
 MSTR@DXFEED,62.32,Prev Day Low 62.32,#ffffff,#008800,left,3,TRUE
 MSTR@DXFEED,60.00,Put Wall 60.00,#ffffff,#00AA00,left,3,TRUE
 MSTR@DXFEED,74.00,Call Wall 74.00,#ffffff,#FF0000,left,3,TRUE
 MSTR@DXFEED,70.00,Key Gamma Strike/Key Delta Strike 70.00,#ffffff,#FF8C00,left,3,TRUE
 MU@DXFEED,688.56,Day High 688.56,#ffffff,#FF0000,left,3,TRUE
-MU@DXFEED,679.46,Day Low 679.46,#ffffff,#00AA00,left,3,TRUE
+MU@DXFEED,673.37,Day Low 673.37,#ffffff,#00AA00,left,3,TRUE
 MU@DXFEED,682.13,Prev Day High 682.13,#ffffff,#CC0000,left,3,TRUE
 MU@DXFEED,653.88,Prev Day Low 653.88,#ffffff,#008800,left,3,TRUE
 MU@DXFEED,600.00,Put Wall 600.00,#ffffff,#00AA00,left,3,TRUE
 MU@DXFEED,700.00,Call Wall 700.00,#ffffff,#FF0000,left,3,TRUE
 MU@DXFEED,800.00,Key Gamma Strike/Key Delta Strike 800.00,#ffffff,#FF8C00,left,3,TRUE
 NBIS@DXFEED,94.05,Day High 94.05,#ffffff,#FF0000,left,3,TRUE
-NBIS@DXFEED,91.33,Day Low 91.33,#ffffff,#00AA00,left,3,TRUE
+NBIS@DXFEED,90.40,Day Low 90.40,#ffffff,#00AA00,left,3,TRUE
 NBIS@DXFEED,98.98,Prev Day High 98.98,#ffffff,#CC0000,left,3,TRUE
 NBIS@DXFEED,92.79,Prev Day Low 92.79,#ffffff,#008800,left,3,TRUE
 NBIS@DXFEED,75.00,Put Wall 75.00,#ffffff,#00AA00,left,3,TRUE
 NBIS@DXFEED,100.00,Call Wall/Key Gamma Strike/Key Delta Strike 100.00,#ffffff,#FF0000,left,3,TRUE
 NIO@DXFEED,3.50,Put Wall/0DTE Put Wall/0DTE Most Negative Net Gamma 3.50,#ffffff,#00AA00,left,3,TRUE
 NIO@DXFEED,4.00,Call Wall/Key Gamma Strike/Key Delta Strike/0DTE Call Wall/0DTE Most Positive Net Gamma 4.00,#ffffff,#FF0000,left,3,TRUE
-NVDA@DXFEED,132.75,Day High 132.75,#ffffff,#FF0000,left,3,TRUE
+NVDA@DXFEED,132.93,Day High 132.93,#ffffff,#FF0000,left,3,TRUE
 NVDA@DXFEED,130.62,Day Low 130.62,#ffffff,#00AA00,left,3,TRUE
 NVDA@DXFEED,132.46,Prev Day High 132.46,#ffffff,#CC0000,left,3,TRUE
 NVDA@DXFEED,126.54,Prev Day Low 126.54,#ffffff,#008800,left,3,TRUE
@@ -198,7 +194,7 @@ PG@DXFEED,140.00,Put Wall 140.00,#ffffff,#00AA00,left,3,TRUE
 PG@DXFEED,155.00,Call Wall 155.00,#ffffff,#FF0000,left,3,TRUE
 PG@DXFEED,145.00,Key Gamma Strike 145.00,#ffffff,#FF8C00,left,3,TRUE
 PG@DXFEED,150.00,Key Delta Strike 150.00,#ffffff,#0000FF,left,3,TRUE
-PLTR@DXFEED,180.89,Day High 180.89,#ffffff,#FF0000,left,3,TRUE
+PLTR@DXFEED,181.37,Day High 181.37,#ffffff,#FF0000,left,3,TRUE
 PLTR@DXFEED,178.80,Day Low 178.80,#ffffff,#00AA00,left,3,TRUE
 PLTR@DXFEED,181.09,Prev Day High 181.09,#ffffff,#CC0000,left,3,TRUE
 PLTR@DXFEED,174.28,Prev Day Low 174.28,#ffffff,#008800,left,3,TRUE
@@ -206,16 +202,15 @@ PLTR@DXFEED,160.00,Put Wall 160.00,#ffffff,#00AA00,left,3,TRUE
 PLTR@DXFEED,190.00,Call Wall 190.00,#ffffff,#FF0000,left,3,TRUE
 PLTR@DXFEED,185.00,Key Gamma Strike 185.00,#ffffff,#FF8C00,left,3,TRUE
 PLTR@DXFEED,200.00,Key Delta Strike 200.00,#ffffff,#0000FF,left,3,TRUE
-QQQ@DXFEED,648.50,Day High 648.50,#ffffff,#FF0000,left,3,TRUE
+QQQ@DXFEED,649.37,Day High 649.37,#ffffff,#FF0000,left,3,TRUE
 QQQ@DXFEED,645.50,Day Low 645.50,#ffffff,#00AA00,left,3,TRUE
 QQQ@DXFEED,648.66,Prev Day High 648.66,#ffffff,#CC0000,left,3,TRUE
 QQQ@DXFEED,641.28,Prev Day Low 641.28,#ffffff,#008800,left,3,TRUE
 QQQ@DXFEED,640.00,Put Wall 640.00,#ffffff,#00AA00,left,3,TRUE
 QQQ@DXFEED,680.00,Call Wall 680.00,#ffffff,#FF0000,left,3,TRUE
 QQQ@DXFEED,650.00,Key Gamma Strike/Key Delta Strike 650.00,#ffffff,#FF8C00,left,3,TRUE
-QQQ@DXFEED,645.00,0DTE Put Wall 645.00,#ffffff,#00AA00,left,3,TRUE
+QQQ@DXFEED,645.00,0DTE Put Wall/0DTE Most Negative Net Gamma 645.00,#ffffff,#00AA00,left,3,TRUE
 QQQ@DXFEED,651.00,0DTE Call Wall/0DTE Most Positive Net Gamma 651.00,#ffffff,#FF0000,left,3,TRUE
-QQQ@DXFEED,641.00,0DTE Most Negative Net Gamma 641.00,#ffffff,#FF8C00,left,3,TRUE
 RDDT@DXFEED,150.00,Put Wall/Key Gamma Strike/Key Delta Strike 150.00,#ffffff,#00AA00,left,3,TRUE
 RDDT@DXFEED,160.00,Call Wall 160.00,#ffffff,#FF0000,left,3,TRUE
 RKLB@DXFEED,50.00,Put Wall/Key Gamma Strike/0DTE Put Wall/0DTE Most Negative Net Gamma 50.00,#ffffff,#00AA00,left,3,TRUE
@@ -224,7 +219,7 @@ RKLB@DXFEED,60.00,Key Delta Strike 60.00,#ffffff,#0000FF,left,3,TRUE
 SKHY@DXFEED,150.00,Put Wall/Key Delta Strike 150.00,#ffffff,#00AA00,left,3,TRUE
 SKHY@DXFEED,200.00,Call Wall/Key Gamma Strike 200.00,#ffffff,#FF0000,left,3,TRUE
 SMCI@DXFEED,23.29,Day High 23.29,#ffffff,#FF0000,left,3,TRUE
-SMCI@DXFEED,22.76,Day Low 22.76,#ffffff,#00AA00,left,3,TRUE
+SMCI@DXFEED,22.57,Day Low 22.57,#ffffff,#00AA00,left,3,TRUE
 SMCI@DXFEED,23.59,Prev Day High 23.59,#ffffff,#CC0000,left,3,TRUE
 SMCI@DXFEED,22.74,Prev Day Low 22.74,#ffffff,#008800,left,3,TRUE
 SMCI@DXFEED,20.00,Put Wall 20.00,#ffffff,#00AA00,left,3,TRUE
@@ -233,7 +228,7 @@ SMCI@DXFEED,30.00,Key Delta Strike 30.00,#ffffff,#0000FF,left,3,TRUE
 SMR@DXFEED,9.00,Put Wall 9.00,#ffffff,#00AA00,left,3,TRUE
 SMR@DXFEED,10.00,Call Wall/Key Gamma Strike/Key Delta Strike 10.00,#ffffff,#FF0000,left,3,TRUE
 SNDK@DXFEED,92.48,Day High 92.48,#ffffff,#FF0000,left,3,TRUE
-SNDK@DXFEED,90.18,Day Low 90.18,#ffffff,#00AA00,left,3,TRUE
+SNDK@DXFEED,89.57,Day Low 89.57,#ffffff,#00AA00,left,3,TRUE
 SNDK@DXFEED,93.86,Prev Day High 93.86,#ffffff,#CC0000,left,3,TRUE
 SNDK@DXFEED,88.28,Prev Day Low 88.28,#ffffff,#008800,left,3,TRUE
 SNDK@DXFEED,87.50,Put Wall 87.50,#ffffff,#00AA00,left,3,TRUE
@@ -250,21 +245,20 @@ SOXS@DXFEED,55.00,Call Wall 55.00,#ffffff,#FF0000,left,3,TRUE
 SOXS@DXFEED,52.00,Key Gamma Strike 52.00,#ffffff,#FF8C00,left,3,TRUE
 SOXX@DXFEED,500.00,Put Wall/Key Gamma Strike/Key Delta Strike 500.00,#ffffff,#00AA00,left,3,TRUE
 SOXX@DXFEED,525.00,Call Wall 525.00,#ffffff,#FF0000,left,3,TRUE
-SPCX@DXFEED,130.22,Day High 130.22,#ffffff,#FF0000,left,3,TRUE
+SPCX@DXFEED,131.08,Day High 131.08,#ffffff,#FF0000,left,3,TRUE
 SPCX@DXFEED,127.98,Day Low 127.98,#ffffff,#00AA00,left,3,TRUE
 SPCX@DXFEED,132.72,Prev Day High 132.72,#ffffff,#CC0000,left,3,TRUE
 SPCX@DXFEED,126.88,Prev Day Low 126.88,#ffffff,#008800,left,3,TRUE
-SPCX@DXFEED,125.00,Put Wall 125.00,#ffffff,#00AA00,left,3,TRUE
+SPCX@DXFEED,120.00,Put Wall 120.00,#ffffff,#00AA00,left,3,TRUE
 SPCX@DXFEED,150.00,Call Wall/Key Delta Strike 150.00,#ffffff,#FF0000,left,3,TRUE
 SPCX@DXFEED,130.00,Key Gamma Strike 130.00,#ffffff,#FF8C00,left,3,TRUE
-SPX@DXFEED,7225.00,Put Wall 7225.00,#ffffff,#00AA00,left,3,TRUE
+SPX@DXFEED,7095.00,Put Wall 7095.00,#ffffff,#00AA00,left,3,TRUE
 SPX@DXFEED,7600.00,Call Wall 7600.00,#ffffff,#FF0000,left,3,TRUE
-SPX@DXFEED,7220.00,Key Gamma Strike 7220.00,#ffffff,#FF8C00,left,3,TRUE
-SPX@DXFEED,7300.00,Key Delta Strike 7300.00,#ffffff,#0000FF,left,3,TRUE
-SPX@DXFEED,7215.00,0DTE Put Wall 7215.00,#ffffff,#00AA00,left,3,TRUE
+SPX@DXFEED,7300.00,Key Gamma Strike/Key Delta Strike 7300.00,#ffffff,#FF8C00,left,3,TRUE
+SPX@DXFEED,7250.00,0DTE Put Wall 7250.00,#ffffff,#00AA00,left,3,TRUE
 SPX@DXFEED,7310.00,0DTE Call Wall/0DTE Most Positive Net Gamma 7310.00,#ffffff,#FF0000,left,3,TRUE
-SPX@DXFEED,7280.00,0DTE Most Negative Net Gamma 7280.00,#ffffff,#FF8C00,left,3,TRUE
-SPY@DXFEED,724.04,Day High 724.04,#ffffff,#FF0000,left,3,TRUE
+SPX@DXFEED,7230.00,0DTE Most Negative Net Gamma 7230.00,#ffffff,#FF8C00,left,3,TRUE
+SPY@DXFEED,724.45,Day High 724.45,#ffffff,#FF0000,left,3,TRUE
 SPY@DXFEED,722.05,Day Low 722.05,#ffffff,#00AA00,left,3,TRUE
 SPY@DXFEED,725.64,Prev Day High 725.64,#ffffff,#CC0000,left,3,TRUE
 SPY@DXFEED,718.92,Prev Day Low 718.92,#ffffff,#008800,left,3,TRUE
@@ -304,10 +298,9 @@ WMT@DXFEED,110.00,Call Wall 110.00,#ffffff,#FF0000,left,3,TRUE
 XOM@DXFEED,145.00,Put Wall 145.00,#ffffff,#00AA00,left,3,TRUE
 XOM@DXFEED,180.00,Call Wall 180.00,#ffffff,#FF0000,left,3,TRUE
 XOM@DXFEED,170.00,Key Gamma Strike/Key Delta Strike 170.00,#ffffff,#FF8C00,left,3,TRUE
-ESZ6.CME@BMD,7225.00,SPX Put Wall 7225.00,#ffffff,#00AA00,left,3,TRUE
+ESZ6.CME@BMD,7095.00,SPX Put Wall 7095.00,#ffffff,#00AA00,left,3,TRUE
 ESZ6.CME@BMD,7600.00,SPX Call Wall 7600.00,#ffffff,#FF0000,left,3,TRUE
-ESZ6.CME@BMD,7220.00,SPX Key Gamma Strike 7220.00,#ffffff,#FF8C00,left,3,TRUE
-ESZ6.CME@BMD,7300.00,SPX Key Delta Strike 7300.00,#ffffff,#0000FF,left,3,TRUE
-ESZ6.CME@BMD,7215.00,SPX 0DTE Put Wall 7215.00,#ffffff,#00AA00,left,3,TRUE
+ESZ6.CME@BMD,7300.00,SPX Key Gamma Strike/SPX Key Delta Strike 7300.00,#ffffff,#FF8C00,left,3,TRUE
+ESZ6.CME@BMD,7250.00,SPX 0DTE Put Wall 7250.00,#ffffff,#00AA00,left,3,TRUE
 ESZ6.CME@BMD,7310.00,SPX 0DTE Call Wall/SPX 0DTE Most Positive Net Gamma 7310.00,#ffffff,#FF0000,left,3,TRUE
-ESZ6.CME@BMD,7280.00,SPX 0DTE Most Negative Net Gamma 7280.00,#ffffff,#FF8C00,left,3,TRUE
+ESZ6.CME@BMD,7230.00,SPX 0DTE Most Negative Net Gamma 7230.00,#ffffff,#FF8C00,left,3,TRUE
